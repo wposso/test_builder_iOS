@@ -1,0 +1,15 @@
+{
+  "project": "test_builder",
+  "platform": "ios",
+  "github": {
+    "owner": "wposso",
+    "repo": "test_builder_iOS"
+  },
+  "ios": {
+    "path": "ios",
+    "signing": false
+  },
+  "flutter": {
+    "version": "3.44.0"
+  }
+}
